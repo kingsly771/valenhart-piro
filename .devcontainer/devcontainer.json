@@ -1,0 +1,15 @@
+{
+    "name": "VALENHART PIRO",
+    "image": "mcr.microsoft.com/devcontainers/python:3.11",
+    "features": {
+        "ghcr.io/devcontainers/features/desktop-lite:1": {},
+        "ghcr.io/devcontainers/features/chromium:1": {}
+    },
+    "postCreateCommand": "pip install --upgrade pip && pip install -r requirements.txt && sudo apt-get update && sudo apt-get install -y chromium-driver",
+    "forwardPorts": [6080],
+    "portsAttributes": {
+        "6080": {
+            "label": "desktop"
+        }
+    }
+}
